@@ -17,6 +17,7 @@ U starszej osoby
 * wyświetlanie powiadomień i jakiś dashboard z nimi
 * możliwość szybkiego kontaktu
 * obsługa dla niedowidzących
+* kalendarz: wizyty u lekarzy + harmonogram przyjmowania leków - tutaj powiadomienie wyskakujące w telefonie
 
 
 Aspekty techniczne:
