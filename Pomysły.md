@@ -1,24 +1,24 @@
 Podstawowa funkcjonalność:
 * 2 rodzaje kont użytkowników
   * opiekun
-  * starsza osoba
+  * pacjent, np. starsza osoba
 
 
-Przy zakladaniu konta wybieramy role i przypisujemy sobie starszą osobe/opiekuna(wielu do wielu)
+Przy zakladaniu konta wybieramy role i przypisujemy sobie pacjenta lub opiekuna(wielu do wielu)
 
 U opiekuna funkcjonalność: 
 * Sprawdzenie lokalizacji starszej osoby
 * wysłanie punktu planu do kalendarza
 * kontakt do starszej osoby
+* Dashboard z powiadomieniu o wykonaniu czynności z kalendarza
 
-U starszej osoby
+U pacjenta
 * monitoring upadków
 * monitoring lokalizacji
 * wyświetlanie powiadomień i jakiś dashboard z nimi
 * możliwość szybkiego kontaktu
 * obsługa dla niedowidzących
-* kalendarz: wizyty u lekarzy + harmonogram przyjmowania leków - tutaj powiadomienie wyskakujące w telefonie
-
+* kalendarz: wizyty u lekarzy + harmonogram przyjmowania leków - tutaj powiadomienie wyskakujące w telefonie, pacjent musi kliknąć wykonano - wtedy opiekun dostaje powiadomienie
 
 Aspekty techniczne:
 * Backend z wykorzystaniem firebase
